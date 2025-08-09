@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SXCM">
+    <file alias="qmldir">D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/SXCM/qmldir</file>
+  </qresource>
+</RCC>
+

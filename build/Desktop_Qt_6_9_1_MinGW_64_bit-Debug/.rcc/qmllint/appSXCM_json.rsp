@@ -1,0 +1,12 @@
+--bare
+-I
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-I
+D:/qt/6.9.1/mingw_64/qml
+--resource
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_SXCM.qrc
+--resource
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appSXCM_raw_qml_0.qrc
+D:/diyi/SXCM/Main.qml
+--json
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appSXCM_qmllint.json

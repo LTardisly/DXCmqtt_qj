@@ -1,0 +1,2 @@
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appSXCM_autogen/include/../EWIEGA46WW/moc_mqttBrige.cpp.json
+D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appSXCM_autogen/include/../EWIEGA46WW/moc_mqttClient.cpp.json

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SXCM/">
+    <file alias="Main.qml">D:/diyi/SXCM/Main.qml</file>
+  </qresource>
+</RCC>
+

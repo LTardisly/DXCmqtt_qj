@@ -1,0 +1,5 @@
+module SXCM
+typeinfo appSXCM.qmltypes
+prefer :/qt/qml/SXCM/
+Main 1.0 Main.qml
+

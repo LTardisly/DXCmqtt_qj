@@ -1,0 +1,384 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                }
+            ],
+            "className": "MqttBridge",
+            "lineNumber": 8,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clientId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "cleanSession",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "keepAliveSec",
+                            "type": "int"
+                        },
+                        {
+                            "name": "username",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "password",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 7,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clientId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "cleanSession",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "keepAliveSec",
+                            "type": "int"
+                        },
+                        {
+                            "name": "username",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 8,
+                    "isCloned": true,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clientId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "cleanSession",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "keepAliveSec",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "isCloned": true,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clientId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "cleanSession",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 10,
+                    "isCloned": true,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clientId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 11,
+                    "isCloned": true,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "host",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "port",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "isCloned": true,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "name": "connectToBroker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "name": "disconnectFromBroker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "qos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 15,
+                    "name": "subscribeTopic",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 16,
+                    "isCloned": true,
+                    "name": "subscribeTopic",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "qos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "retain",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "name": "publishText",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "qos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 18,
+                    "isCloned": true,
+                    "name": "publishText",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 19,
+                    "isCloned": true,
+                    "name": "publishText",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "connected",
+                    "notify": "connectedChanged",
+                    "read": "connected",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "MqttBridge",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "connectedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "textUtf8",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "name": "messageArrived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "line",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "name": "log",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 3,
+                    "name": "onWorkerConnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "name": "onWorkerDisconnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "topic",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "payload",
+                            "type": "QByteArray"
+                        }
+                    ],
+                    "index": 5,
+                    "name": "onWorkerMessageArrived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "line",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "name": "onWorkerLog",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "mqttBrige.h",
+    "outputRevision": 69
+}

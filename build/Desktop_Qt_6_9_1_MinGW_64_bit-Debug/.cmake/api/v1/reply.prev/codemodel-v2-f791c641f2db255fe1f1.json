@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-7ad13ca7d64b75115f14.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SXCM",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-c55fb318c5838aa79b61.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-70570b24c04326c834d5.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-704d73bac5858b813a44.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-c5727989e87a0d458fbd.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-fa3f81f1c4749119865d.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM-Debug-070c9889292ecae3cb62.json",
+					"name" : "appSXCM",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_autogen-Debug-e05ad2f08522ad86a43a.json",
+					"name" : "appSXCM_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_autogen_timestamp_deps-Debug-32b9f842859043019a81.json",
+					"name" : "appSXCM_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_copy_qml-Debug-993b684de537868855e0.json",
+					"name" : "appSXCM_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_copy_res-Debug-21b1897a303ad348f181.json",
+					"name" : "appSXCM_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_qmlimportscan-Debug-ce8db802c7b7e2e18ccd.json",
+					"name" : "appSXCM_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_qmllint-Debug-3159bfc991bbd7113d69.json",
+					"name" : "appSXCM_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_qmllint_json-Debug-2444984876e805546ce1.json",
+					"name" : "appSXCM_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_qmllint_module-Debug-fd9110011b1c3c331edf.json",
+					"name" : "appSXCM_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSXCM_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSXCM_qmltyperegistration-Debug-89de2e92a833a1b0f57d.json",
+					"name" : "appSXCM_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appSXCM_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appSXCM_aotstats_target-Debug-dccd604f817b4d5646c7.json",
+					"name" : "module_appSXCM_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/diyi/SXCM/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/diyi/SXCM"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
